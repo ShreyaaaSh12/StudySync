@@ -418,3 +418,98 @@ body{
     font-size: 0.875rem;
     gap:0.5rem;
 }
+
+.newsSection{
+    display:grid;
+    max-width: 1200px;
+    grid-template-columns: repeat(2,1fr);
+    margin:0 auto;
+    margin-top: 2rem;
+    background-color: var(--light-gray);
+    place-items: center;
+    overflow: hidden;
+    border-radius:0.625rem;
+    height:40vh;
+}
+
+#newsImg{
+    height:100%;
+    width:100%;
+    object-fit:cover;
+    object-position:center;
+    display: block;
+}
+
+.newsRight{
+    place-items:start;
+    padding:4rem;
+}
+
+#newsTitle{
+    color: var(--primary-color);
+    font-weight: bolder;
+    font-size: 2.2rem;
+}
+
+#newsDesc{
+    color:#777;
+    text-align: left;
+}
+
+.newsForm{
+    padding: 1rem;
+    margin-bottom: 0.6rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    padding-left: 0px;
+}
+
+#newsEmail{
+    background-color: var(--background-color);
+    outline: none;
+    color: #333;
+    padding: 0.5rem;
+    border:1px solid #ccc;
+    border-radius: 4px;
+}
+
+#emailSubmit{
+    background-color:var(--primary-color);
+    color: white;
+    padding:0.5rem;
+    font-weight: bold;
+    outline:none;
+    border:1px solid #ccc;
+    border-radius: 0.25rem;
+}
+
+#newsEmail:focus{
+    border-color: #2563eb;
+    box-shadow:0 4px 8px rgba(0,0,0,0.3);
+}
+
+#emailSubmit:hover{
+    background-color: var(--link-color);
+}
+
+#newsPolicy{
+    text-align: left;
+    font-size:0.7rem;
+    color: #777;
+}
+
+#newsPolicy a{
+    text-decoration: underline;
+    color: var(--link-color);
+}
+
+@media screen and (max-width:760px) {
+    #newsImg{
+        display:none;
+    }
+
+    .newsRight{
+        width:100vw;
+    }
+}
