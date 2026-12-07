@@ -534,6 +534,7 @@ body{
     display: flex;
     justify-content: space-between;
     padding: 1rem;
+    padding-bottom: 2rem;
 }
 
 .leftFooter{
@@ -565,6 +566,7 @@ body{
 
 #FillerText{
     color: var(--dark-gray);
+    padding: 0rem;
 }
 
 .rightFooter{
@@ -573,6 +575,7 @@ body{
     text-decoration: none;
     grid-gap:5rem;
     color: #777;
+    padding-left:7.5rem;
 }
 
 .rightFooter ul{
@@ -582,10 +585,36 @@ body{
     font-size: 1rem;
     display: flex;
     flex-direction: column;
-    gap:1.2rem;
-    font-size: 1rem;
+    gap:1rem;
+    font-size: 0.9rem;
 }
 
 .rightFooter a{
     color:#777;
+}
+
+.rightFooter h3{
+    color: black;
+    font-weight: bold;
+}
+
+.footerCopyright{
+    color: var(--dark-gray);
+    border-top: 1px solid #E5E7EB;
+    padding: 1rem;
+    font-size:0.85rem;
+}
+
+@media screen and (max-width:1080px){
+    .footerSection{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .rightFooter{
+        align-items: flex-start;
+        padding:0 auto;
+        justify-content: space-evenly;
+        grid-template-columns:repeat(auto,1fr);
+    }
 }
