@@ -81,10 +81,7 @@ body{
         display:flex;
     }
 }
-.menuButton{
-    background-color:var(--background-color);
-    border:none;
-}
+
 #menuIcon{
     display:none;
     border:none;
@@ -98,6 +95,7 @@ body{
         display: block;
     }
 }
+
 .heroSection{
     margin-top: 2rem;
 }
@@ -615,6 +613,6 @@ body{
         align-items: flex-start;
         padding:0 auto;
         justify-content: space-evenly;
-        grid-template-columns:repeat(auto,1fr);
+        grid-template-columns:repeat(auto);
     }
 }
