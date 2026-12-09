@@ -610,9 +610,18 @@ body{
         justify-content: center;
     }
     .rightFooter{
-        align-items: flex-start;
-        padding:0 auto;
-        justify-content: space-evenly;
-        grid-template-columns:repeat(auto);
+        margin-top: 3rem;
+        align-items:flex-start;
+        padding:0;
+        margin-left:0;
+        justify-content: space-between;
+        grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+        width: 100vw;
+    }
+
+    .leftFooter{
+        width:100vw;
+        justify-content: center;
+        align-items: center;
     }
 }
